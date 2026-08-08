@@ -1,0 +1,15 @@
+Fibonacci Series Testbench
+--------------------------
+Term 0 | Expected: 0 | Result: 0 | PASS
+Term 1 | Expected: 1 | Result: 1 | PASS
+Term 2 | Expected: 1 | Result: 1 | PASS
+Term 3 | Expected: 2 | Result: 2 | PASS
+Term 4 | Expected: 3 | Result: 3 | PASS
+Term 5 | Expected: 5 | Result: 5 | PASS
+Term 6 | Expected: 8 | Result: 8 | PASS
+Term 7 | Expected: 13 | Result: 13 | PASS
+Term 8 | Expected: 21 | Result: 21 | PASS
+Term 9 | Expected: 34 | Result: 34 | PASS
+--------------------------
+Tests Passed: 10/10
+All tests passed successfully!
